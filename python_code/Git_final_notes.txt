@@ -1,0 +1,60 @@
+transfer every thing from one repo to another repo -- >  git remote add origin https://github.com/moreshripatigithub/localrepo.git   first add your repo
+
+then run this command to authonticate with git
+
+git branch -M main
+git push -u origin main
+
+
+_______________________________________________________________________________________________________________________
+# first your github connect with vs code
+
+1.if you want to change repo to store your code
+
+--> git remote add origin https://github.com/moreshripatigithub/localrepo.git    -- repo path copy and paste
+
+then run this command to authonticate with git
+
+git branch -M main
+git push -u origin main 
+
+
+--> check git stutus  
+   git stutus
+
+--> add changed file 
+  git add file_name        --> if you want to add all [ git add . ]
+
+--> commit the changes
+
+git commit -m "commit_msg"
+
+--> push code
+
+git push
+
+___________________________________________________________________________________________________________________________________________________
+Note = 
+1.cd (change directiories)   ex = cd pass_file_name
+
+
+__________________________________________________________________________________________________________________
+note = 
+
+git remote -v = it will give all details where exactly our repo is present
+
+change repo to another = git remote set-url origin https://github.com/moreshripatigithub/API_REPOSITORY.git
+
+
+___________________________________________________________________________________________________________________________________________
+Note
+
+1.git branch  --> to see all braches
+
+2.git checkout -b feature/login  --> create a new branch
+
+3.git push -u origin feature/login  --> push new branch to git hub
+
+4.git checkout main  --> switch one to another branch
+
+
